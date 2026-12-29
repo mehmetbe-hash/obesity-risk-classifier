@@ -1,14 +1,7 @@
-hf_readme_text = """---
-title: Obesity Risk Prediction
-emoji: ⚖️
-colorFrom: blue
-colorTo: green
-sdk: streamlit
-app_file: app.py
-pinned: false
----
-
 # Multi-Class Prediction of Obesity Risk
+
+- **Live App:** https://obesity-risk-classifier.streamlit.app
+- **GitHub Repository:** https://github.com/mehmetbe-hash/obesity-risk-classifier
 
 Streamlit application and benchmark pipeline for the Kaggle **Multi-Class Prediction of Obesity Risk** competition (`NObeyesdad`, 7 classes).
 
@@ -39,7 +32,7 @@ In this project, we built and evaluated a multi-class classification pipeline fo
 To verify generalization beyond a single split, we ran 5-fold Stratified Cross-Validation on LightGBM, obtaining a mean accuracy of **0.9053 ± 0.0049**, which confirmed strong consistency without noticeable overfitting. Based on both peak accuracy and training efficiency, **LightGBM** was selected as the final model.
 
 Finally, we generated predictions for the test set, inverse-transformed the encoded labels back to their original class names, and exported `submission.csv` with **13,840 rows**, **7 unique classes**, and **0 missing values**. Class distribution checks showed close alignment between training labels and test predictions, and the model artifacts (classifier, label encoder, and feature order) were serialized into `lgbm_obesity_model.joblib` for reuse.
-"""
+
 
 with open("README.md", "w", encoding="utf-8") as f:
     f.write(hf_readme_text)
